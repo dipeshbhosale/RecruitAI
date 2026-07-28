@@ -1,0 +1,14 @@
+# RecruitAI — production dependencies
+# Install: pip install -r requirements.txt
+
+# ── Streamlit ───────────────────────────────────────────────────────────────
+streamlit>=1.35.0,<2.0
+
+# ── Groq SDK ────────────────────────────────────────────────────────────────
+groq>=0.9.0
+
+# ── HTTP / networking ────────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Environment / config ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0
